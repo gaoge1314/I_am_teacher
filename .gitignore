@@ -1,0 +1,11 @@
+# 学习课程内容（课程原文 + 你的练习代码）
+lessons/
+
+# 个人学习笔记
+notes/
+
+# 环境变量（API key 等敏感信息）
+.env
+.env
+.env.local
+*.env
